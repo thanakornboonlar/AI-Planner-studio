@@ -69,3 +69,5 @@ dist-platform/
 /scripts/ifcx/ifcx-project-controle/Cargo.lock
 /ifcx-uitvoer/
 /ifcx-kapot/
+
+graphify-out/
